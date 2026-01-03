@@ -1,0 +1,239 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(180deg, white,teal,black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#maincontainer{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    z-index: -1;
+    overflow: hidden;
+}
+.watch{
+    width: 200px;
+}
+#watch1{
+    position: absolute;
+    transform: rotate(20deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: watch1 10s infinite both alternate ease-in-out;
+}
+#watch2{
+    position: absolute;
+    right: 3vw;
+    transform: rotate(-20deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: watch2 12s infinite both alternate ease-in-out;
+}
+#watch3{
+    position: absolute;
+    bottom: 3vw;
+    transform: rotate(-30deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: watch3 7s infinite both alternate ease-in-out;
+}
+#watch4{
+    position: absolute;
+    bottom: 3vw;
+    right: 3vw;
+    transform: rotate(30deg);
+    filter: drop-shadow(2px 2px 2px black);
+    animation: watch4 9s infinite both alternate ease-in-out;
+}
+@keyframes watch1{
+    0%{
+        transform: translate(0px,0px) rotate(-40deg) ;
+    }
+    25%{
+        transform: translate(400px,200px) rotate(60deg) ;
+    }
+    50%{
+        transform: translate(600px,-200px) rotate(-200deg) 
+    }
+    75%{
+        transform: translate(500px,200px) rotate(320deg) 
+    }
+    100%{
+        transform: translate(-300px,700px) rotate(-40deg) ;
+    }
+}
+@keyframes watch2{
+    0%{
+        transform: translate(0px,0px) rotate(-40deg) ;
+    }
+    25%{
+        transform: translate(-400px,300px) rotate(-170deg) ;
+    }
+    50%{
+        transform: translate(-800px,-200px) rotate(200deg) 
+    }
+    75%{
+        transform: translate(-100px,200px) rotate(300deg) 
+    }
+    100%{
+        transform: translate(-300px,700px) rotate(-40deg) ;
+    }
+}
+@keyframes watch3{
+    0%{
+        transform: translate(0px,0px) rotate(-40deg) ;
+    }
+    25%{
+        transform: translate(-400px,200px) rotate(270deg) ;
+    }
+    50%{
+        transform: translate(600px,-200px) rotate(200deg) 
+    }
+    75%{
+        transform: translate(500px,200px) rotate(-340deg) 
+    }
+    100%{
+        transform: translate(-300px,700px) rotate(-40deg) ;
+    }
+}
+@keyframes watch4{
+    0%{
+        transform: translate(0px,0px) rotate(-40deg) ;
+    }
+    25%{
+        transform: translate(-400px,-200px) rotate(100deg) ;
+    }
+    50%{
+        transform: translate(-600px,-200px) rotate(-250deg) 
+    }
+    75%{
+        transform: translate(500px,-200px) rotate(120deg) 
+    }
+    100%{
+        transform: translate(-300px,700px) rotate(-40deg) ;
+    }
+}
+
+#div{
+    width: 40vw;
+    height: 50vh;
+    background-color: rgba(0, 0, 0, 0.681);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+    border-radius: 1vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 0.1vw 0.1vw 0.1vw black;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Dancing+Script:wght@400..700&family=Pacifico&display=swap');
+h1{
+    color: yellow;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    text-shadow: 2px 2px 2px black;
+    font-weight: bold;
+    font-size: 2.5vw;
+}
+#email{
+    width: 80%;
+    height: 3vh;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px black;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    border-bottom: 0.5vw solid aqua;
+    text-align: center;
+    font-size: 1.2vw;
+    letter-spacing: 0.5vw;
+}
+#container{
+    display: flex;
+    width: 80%;
+    height: 3vh;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px black;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    border-bottom: 0.5vw solid aqua;
+    text-align: center;
+    font-size: 1.2vw;
+    letter-spacing: 0.5vw;
+}
+#pass{
+    width: 90%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    text-align: center;
+    letter-spacing: 0.5vw;
+    font-weight: bold;
+    font-size: 1.2vw;
+    color: white;
+}
+#icon{
+    width:4%;
+    height: 80%;
+}
+#icon:hover{
+    transform: rotate(20deg);
+    cursor: pointer;
+}
+.submit{
+    width: 40%;
+    height: 4vh;
+    border-radius: 10px;
+    box-shadow: 0.5vh 0.5vh 0.5vh black;
+    background-color: royalblue;
+    color: white;
+    letter-spacing: 0.5vw;
+    font-weight: bold;
+    font-size: 2vh;
+}
+.submit:hover{
+    animation: animation 0.6s both alternate ;
+    cursor: pointer;
+}
+#submit{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0.5vh 0.5vh 0.5vh black;
+    background-color: royalblue;
+    color: white;
+    letter-spacing: 0.5vw;
+    font-weight: bold;
+    font-size: 2vh;
+    cursor: pointer;
+}
+@keyframes animation{
+    0%{
+        transform: translate(0px) skew(0deg,0deg);
+    }
+    25%{
+        transform: translate(10px) skew(5deg,10deg);
+    }
+    50%{
+        transform: translate(-10px) skew(-5deg,-10deg);
+    }
+    75%{
+        transform: translate(15px) skew(7deg,15deg);
+    }
+}
+a{
+    color: white;
+    letter-spacing: 0.3vw;
+    font-size: 1vw;
+}
